@@ -2,12 +2,7 @@
 
 Aplicación móvil nativa para Android, desarrollada en **Kotlin**, que permite consultar información institucional de la **Universidad Técnica Estatal de Quevedo (UTEQ)**: noticias, videos de resúmenes semanales y revistas mensuales. Los datos se obtienen desde **Supabase** mediante su SDK para Kotlin y se muestran en `ListView` con adaptadores personalizados.
 
-> **Autor:** _Tu nombre completo_
-> **Asignatura:** _Nombre de la asignatura_
-> **Docente:** _Nombre del docente_
-> **Periodo académico:** _Periodo_
 
----
 ---
 
 ## 📸 Capturas de pantalla
