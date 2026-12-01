@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".MainActivity">
+
+    <!-- Encabezado con las imágenes de los logos agregados por el usuario -->
+    <include layout="@layout/header_uteq_logo" />
+
+    <!-- Navigation TabLayout para Noticias, Videos y Revistas -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:tabIndicatorColor="@color/uteq_green"
+        app:tabIndicatorHeight="3dp"
+        app:tabSelectedTextColor="@color/uteq_green"
+        app:tabTextColor="@color/uteq_text_secondary"
+        app:tabMode="fixed"
+        app:tabGravity="fill" />
+
+    <!-- Divider sutil -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0" />
+
+    <!-- ViewPager2 Container -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Footer UTEQ 2026 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="8dp"
+        android:paddingBottom="12dp"
+        android:text="@string/footer_uteq"
+        android:textColor="@color/uteq_text_secondary"
+        android:textSize="13sp"
+        android:background="@color/white" />
+
+</LinearLayout>

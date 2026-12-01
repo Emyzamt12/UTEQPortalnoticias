@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="16dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="4dp"
+    android:background="@color/white">
+
+    <!-- Categoría (Texto Verde Negrita, estilo imagen de referencia) -->
+    <TextView
+        android:id="@+id/txtCategoriaNoticia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/uteq_green_medium"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        tools:text="Institucional" />
+
+    <!-- Titular de la Noticia (Texto Negro Negrita) -->
+    <TextView
+        android:id="@+id/txtTituloNoticia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="#212121"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:lineSpacingExtra="2dp"
+        tools:text="Potencia tu futuro profesional: las ventajas de cursar una maestría en la UTEQ" />
+
+    <!-- Imagen de Portada con Bordes Redondeados -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imgPortadaNoticia"
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:layout_marginTop="10dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Portada de Noticia"
+        app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.Corner8"
+        tools:src="@drawable/ic_placeholder" />
+
+    <!-- Fecha de Publicación (Ícono Calendario Azul + Texto) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_calendar_blue"
+            android:contentDescription="Fecha" />
+
+        <TextView
+            android:id="@+id/txtFechaNoticia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:textColor="#212121"
+            android:textSize="14sp"
+            tools:text="Publicada el: 2025-07-09" />
+    </LinearLayout>
+
+    <!-- Enlace para Leer Noticia Completa (Ícono Globo Azul + Enlace Azul Subrayado) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_globe"
+            android:contentDescription="Enlace Web" />
+
+        <TextView
+            android:id="@+id/btnEnlaceNoticia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:textColor="#1976D2"
+            android:textSize="13sp"
+            android:maxLines="2"
+            android:ellipsize="end"
+            tools:text="https://uteq.edu.ec/es/comunicacion/noticia/potencia-futuro-profesional-ventajas-cursar-maestria-uteq" />
+    </LinearLayout>
+
+    <!-- Línea Divisora entre Noticias -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:background="#E0E0E0" />
+
+</LinearLayout>

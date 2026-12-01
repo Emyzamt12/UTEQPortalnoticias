@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="16dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="4dp"
+    android:background="@color/white">
+
+    <!-- Distribución: Portada al lado izquierdo, Información al lado derecho -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Portada de Revista (Lado Izquierdo) -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imgPortadaRevista"
+            android:layout_width="110dp"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Portada de Revista"
+            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.Corner8"
+            tools:src="@drawable/ic_placeholder" />
+
+        <!-- Información de Revista (Lado Derecho) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="14dp"
+            android:orientation="vertical">
+
+            <!-- Título -->
+            <TextView
+                android:id="@+id/txtTituloRevista"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#212121"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:maxLines="3"
+                android:ellipsize="end"
+                tools:text="Revista Institucional UTEQ - Edición Especial" />
+
+            <!-- Año -->
+            <TextView
+                android:id="@+id/txtAnioRevista"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/uteq_green_medium"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                tools:text="Año: 2025" />
+
+            <!-- Mes -->
+            <TextView
+                android:id="@+id/txtMesRevista"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="#616161"
+                android:textSize="13sp"
+                tools:text="Mes: Julio" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <!-- Enlace Web -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/ic_globe"
+                    android:contentDescription="Enlace Web" />
+
+                <TextView
+                    android:id="@+id/btnEnlaceRevista"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:textColor="#1976D2"
+                    android:textSize="12sp"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    tools:text="https://uteq.edu.ec/revistas/julio2025.pdf" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Línea Divisora -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:background="#E0E0E0" />
+
+</LinearLayout>

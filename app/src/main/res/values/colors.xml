@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- UTEQ Institutional Colors -->
+    <color name="uteq_green">#006633</color>
+    <color name="uteq_green_dark">#004D25</color>
+    <color name="uteq_green_light">#E8F5E9</color>
+    <color name="uteq_green_medium">#2E7D32</color>
+    <color name="uteq_accent">#F1A80A</color>
+    <color name="uteq_bg">#F4F6F8</color>
+    <color name="uteq_card_bg">#FFFFFF</color>
+    <color name="uteq_text_primary">#1F2937</color>
+    <color name="uteq_text_secondary">#6B7280</color>
+    <color name="uteq_link">#006633</color>
+    <color name="uteq_category_bg">#E0F2FE</color>
+    <color name="uteq_category_text">#0369A1</color>
+</resources>

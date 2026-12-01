@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Noticias UTEQ</string>
+    <string name="uteq_title">UTEQ</string>
+    <string name="uteq_full_name">Universidad Técnica Estatal de Quevedo</string>
+    <string name="tab_noticias">Noticias</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_revistas">Revistas</string>
+    <string name="leer_noticia">Leer noticia completa</string>
+    <string name="ver_video">Reproducir video</string>
+    <string name="ver_revista">Ver revista</string>
+    <string name="loading">Cargando información desde Supabase…</string>
+    <string name="error_loading">Error al conectar con Supabase. Mostrando datos disponibles.</string>
+    <string name="retry">Reintentar</string>
+    <string name="no_data">No hay información disponible.</string>
+    <string name="fecha_publicada_format">Publicada el: %1$s</string>
+    <string name="anio_format">Año: %1$s</string>
+    <string name="mes_format">Mes: %1$s</string>
+    <string name="footer_uteq">UTEQ 2026</string>
+</resources>
