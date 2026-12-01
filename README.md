@@ -136,16 +136,6 @@ app/src/main/
 
 ---
 
-## ✅ Evidencias
-
-- [x] Tres interfaces implementadas (noticias, videos y revistas)
-- [x] Registros obtenidos desde Supabase
-- [x] Imágenes cargadas con Glide
-- [x] Enlaces externos abiertos con Intent
-- [x] Capturas de pantalla en la carpeta `/capturas`
-- [x] Código fuente publicado en GitHub
-
----
 
 ## 📄 Licencia
 
