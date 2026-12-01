@@ -8,7 +8,15 @@ Aplicación móvil nativa para Android, desarrollada en **Kotlin**, que permite 
 > **Periodo académico:** _Periodo_
 
 ---
+---
 
+## 📸 Capturas de pantalla
+
+| Noticias UTEQ | Videos UTEQ | Revista Mensual |
+|:---:|:---:|:---:|
+| ![Noticias](./capturas/Noticias.png) | ![Videos](./capturas/Videos.png) | ![Revistas](./capturas/Revistas.png) |
+
+---
 ## 📋 Funcionalidades
 
 | Módulo | Tabla Supabase | Contenido por elemento | Orden |
@@ -111,15 +119,6 @@ app/src/main/
     └── values/colors.xml        # Colores institucionales UTEQ
 ```
 
----
-
-## 📸 Capturas de pantalla
-
-| Noticias UTEQ | Videos UTEQ | Revista Mensual |
-|:---:|:---:|:---:|
-| ![Noticias](./capturas/Noticias.png) | ![Videos](./capturas/Videos.png) | ![Revistas](./capturas/Revistas.png) |
-
----
 
 ## 🚀 Cómo funciona
 
