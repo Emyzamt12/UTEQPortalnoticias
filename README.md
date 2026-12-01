@@ -117,7 +117,7 @@ app/src/main/
 
 | Noticias UTEQ | Videos UTEQ | Revista Mensual |
 |:---:|:---:|:---:|
-| ![Noticias](./capturas/noticias.png) | ![Videos](./capturas/videos.png) | ![Revistas](./capturas/revistas.png) |
+| ![Noticias](./capturas/Noticias.png) | ![Videos](./capturas/Videos.png) | ![Revistas](./capturas/Revistas.png) |
 
 ---
 
