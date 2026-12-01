@@ -14,7 +14,7 @@ Aplicación móvil nativa para Android, desarrollada en **Kotlin**, que permite 
 
 | Noticias UTEQ | Videos UTEQ | Revista Mensual |
 |:---:|:---:|:---:|
-| ![Noticias](./capturas/Noticias.png) | ![Videos](./capturas/Videos.png) | ![Revistas](./capturas/Revistas.png) |
+| ![Noticias](./capturas/Noticias.png.jpeg) | ![Videos](./capturas/Videos.png.jpeg) | ![Revistas](./capturas/Revistas.png.jpeg) |
 
 ---
 ## 📋 Funcionalidades
