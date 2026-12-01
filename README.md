@@ -120,23 +120,6 @@ app/src/main/
 ```
 
 
-## 🚀 Cómo funciona
-
-1. Al abrir cada pantalla se realiza una consulta al SDK de Supabase, por ejemplo:
-
-   ```kotlin
-   supabase.from("noticias").select {
-       order("fecha_publicacion", Order.DESCENDING)
-       limit(10)
-   }.decodeList<Noticia>()
-   ```
-2. Los datos se pasan al adaptador personalizado, que infla el *layout* de cada elemento.
-3. Glide descarga y muestra la imagen de portada.
-4. Al tocar el enlace (o la portada, en videos) se lanza un `Intent` con `ACTION_VIEW` para abrir el navegador o la app de YouTube.
-
----
-
-
 ## 📄 Licencia
 
 Proyecto con fines académicos. Los contenidos institucionales pertenecen a la Universidad Técnica Estatal de Quevedo.
